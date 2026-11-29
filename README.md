@@ -12,8 +12,8 @@
 * 📡 Network Engineering - TCP/IP, Network Programming (Socket), Firewall, VLAN, OSPF
 * ☁️ Cloud Engineering - Cloud-hosted MQTT Broker, Docker, Linux VPS, REST API Integration
 * 🐧 Linux - Ubuntu, Debian, Python Scripting, Raspberry Pi OS.
-* 🧠 AI - Python, Machine Learning, Edge AI on microcontrollers (AIoT), Model Training and Evaluation
-* 🤖 IoT - ESP32, MQTT, Node-RED, RFID, Raspberry Pi, Secure IoT Communication
+* 🧠 AI - Python, Machine Learning, Model Training and Evaluation
+* 🤖 IoT - ESP32, MQTT, RFID, Raspberry Pi, Secure IoT Communication
 ---
 
 ## 🌐 Socials
