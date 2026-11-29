@@ -3,7 +3,7 @@
 
 ## About me
 
-* 🎓 Fun fact: I've been studying at PENS since 2024 and I'm currently doing an internship at a confidential company
+* 🎓 Fun fact: I've been studying at PENS since 2024 and I'm Previously interned at a telecommunications operator
 * 💙 Loving Linux, Bash, Python, IP and Network Routing 
 
 ## 📖 I'm currently learning and enthusiast
