@@ -1,4 +1,4 @@
-<p align="center"><img src="readme.gif" width="600"></p>
+<p align="center"><img src="readme.jpg" width="600"></p>
 <h3 align="center">halohalohalo!!! Azriel here (‾◡◝)</h3>
 
 ## About me
