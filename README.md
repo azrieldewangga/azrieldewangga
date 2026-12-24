@@ -3,7 +3,7 @@
 
 ## About me
 
-* 🎓 I've been studying at PENS since 2024 and I'm Previously interned at a telecommunications operator
+* 🎓 I've been studying at PENS since 2024 and I'm currently an intern at PT Packet Systems Indonesia.
 * 💙 Loving Linux, Python and Network Routing 
 
 ## 📖 I'm currently learning and enthusiast
