@@ -18,9 +18,3 @@
 * 🤖 **IoT** — ESP32, MQTT, RFID, Raspberry Pi, Secure IoT Communication
 
 ---
-
-## 🌐 Socials
-
-[![Instagram](img.shields.io/badge/Instagram-1E4620?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
-[![Email](img.shields.io/badge/Email-1E4620?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azrielpens@gmail.com)
-[![Portfolio](img.shields.io/badge/Portfolio-1E4620?style=for-the-badge&logo=googlechrome&logoColor=white)](https://azrl.cc)
