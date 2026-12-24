@@ -1,23 +1,26 @@
-<p align="center"><img src="readme.jpg" width="600"></p>
-<h3 align="center">halohalohalo!!! Azriel here (‾◡◝)</h3>
+<p align="center">
+  <img src="readme.jpg" width="600" alt="Doctor Doom Banner">
+</p>
+
+<h3 align="center">All systems answer to azrl.</h3>
 
 ## About me
 
-* 🎓 I've been studying at PENS since 2024 and I'm currently an intern at PT Packet Systems Indonesia.
-* 💙 Loving Linux, Python and Network Routing 
+* 🎓 I've been studying at PENS since 2024, and I'm currently an intern at PT Packet Systems Indonesia
+* 💚 Linux, Python, and Network Routing
 
-## 📖 I'm currently learning and enthusiast
+## 📖 Current Focus & Interests
 
+* 📡 **Network Engineering** — TCP/IP, Network Programming (Socket), Firewall, VLAN, OSPF
+* ☁️ **Cloud Engineering** — Cloud-hosted MQTT Broker, Docker, Linux VPS, REST API Integration
+* 🐧 **Linux** — Ubuntu, Debian, Python Scripting, Raspberry Pi OS
+* 🧠 **AI** — Python, Machine Learning, Model Training & Evaluation
+* 🤖 **IoT** — ESP32, MQTT, RFID, Raspberry Pi, Secure IoT Communication
 
-* 📡 Network Engineering - TCP/IP, Network Programming (Socket), Firewall, VLAN, OSPF
-* ☁️ Cloud Engineering - Cloud-hosted MQTT Broker, Docker, Linux VPS, REST API Integration
-* 🐧 Linux - Ubuntu, Debian, Python Scripting, Raspberry Pi OS.
-* 🧠 AI - Python, Machine Learning, Model Training and Evaluation
-* 🤖 IoT - ESP32, MQTT, RFID, Raspberry Pi, Secure IoT Communication
 ---
 
 ## 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/azzr1el)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:azrielpens@gmail.com)
 
-
+[![Instagram](https://shields.io)](https://instagram.com/azzr1el)
+[![Email](https://shields.io)](mailto:azrielpens@gmail.com)
+[![Portfolio](https://shields.io)](https://azrl.cc)
